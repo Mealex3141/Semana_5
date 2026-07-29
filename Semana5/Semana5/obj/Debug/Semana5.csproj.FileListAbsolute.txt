@@ -1,0 +1,9 @@
+C:\Users\HP-ZBOOK\Desktop\POO\Semana5\Semana5\bin\Debug\Semana5.exe.config
+C:\Users\HP-ZBOOK\Desktop\POO\Semana5\Semana5\bin\Debug\Semana5.exe
+C:\Users\HP-ZBOOK\Desktop\POO\Semana5\Semana5\bin\Debug\Semana5.pdb
+C:\Users\HP-ZBOOK\Desktop\POO\Semana5\Semana5\obj\Debug\Semana5.csproj.AssemblyReference.cache
+C:\Users\HP-ZBOOK\Desktop\POO\Semana5\Semana5\obj\Debug\Semana5.Properties.Resources.resources
+C:\Users\HP-ZBOOK\Desktop\POO\Semana5\Semana5\obj\Debug\Semana5.csproj.GenerateResource.cache
+C:\Users\HP-ZBOOK\Desktop\POO\Semana5\Semana5\obj\Debug\Semana5.csproj.CoreCompileInputs.cache
+C:\Users\HP-ZBOOK\Desktop\POO\Semana5\Semana5\obj\Debug\Semana5.exe
+C:\Users\HP-ZBOOK\Desktop\POO\Semana5\Semana5\obj\Debug\Semana5.pdb
